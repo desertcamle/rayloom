@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rayloom 知光"
+  short_description: "结合 Zemax 和本地 MCP，复核光学设计、公差、装调与暗场净空"
+  default_prompt: "用 $rayloom 复核当前物镜，保持原指标，找出仿真、加工和装调风险并给出依据。"
