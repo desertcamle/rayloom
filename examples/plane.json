@@ -1,0 +1,13 @@
+{
+  "pupil_radius_mm": 1,
+  "stop_gap_mm": 0,
+  "field_angles_deg": [0, 10],
+  "surfaces": [
+    {
+      "radius_mm": null,
+      "semi_mm": 2,
+      "thickness_mm": 1,
+      "n_after": 1
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "wavelength_nm": 550,
+  "object_na": 0.25,
+  "field_diameter_mm": 1.2,
+  "wd_mm": 4,
+  "efl_mm": 20,
+  "tube_mm": 200
+}

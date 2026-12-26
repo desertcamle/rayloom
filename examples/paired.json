@@ -1,0 +1,9 @@
+{
+  "branch": ".",
+  "expected_trials": 6,
+  "joint_column": "both",
+  "scenarios": [
+    {"label": "A", "csv": "trials.csv", "column": "condition_a"},
+    {"label": "B", "csv": "trials.csv", "column": "condition_b"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "profile": [
+    {"z_mm": 4.0, "r_mm": 5.0},
+    {"z_mm": 4.6, "r_mm": 8.5},
+    {"z_mm": 8.0, "r_mm": 9.0}
+  ],
+  "angle_deg": 65,
+  "divergence_deg": 1,
+  "travel_mm": 0.2,
+  "scan_radius_mm": 0.6,
+  "beam_radius_mm": 0.15,
+  "reserve_mm": 0.1
+}
