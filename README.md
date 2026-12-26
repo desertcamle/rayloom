@@ -1,5 +1,7 @@
 # Rayloom 知光
 
+> 独立个人教学项目，版本 1.0.0。产品名称仅用于说明兼容性。本项目与同名服务、Ansys、OpenAI 及所列参考项目没有隶属、赞助或认证关系。仓库只包含通用工具和虚构算例。使用原生复测时，请自行取得相应软件及 API 的合法授权。
+
 **给光学设计做一次可复算的检查。** Rayloom 把常用的光学计算、光机净空检查和公差表复核做成了命令行工具，也能作为 Codex 技能或本地 MCP 服务器使用。
 
 *Rayloom is a local optical engineering toolkit for Codex, the command line, and MCP clients. Check first-order estimates, trace refractive rays, inspect surface geometry, and compare paired tolerance trials. An optional ZOS-API probe rechecks a trusted OpticStudio model.*
@@ -98,6 +100,12 @@ $model = Read-Host '请输入可信镜头文件的绝对路径'
 ```
 
 复测会占用许可会话，仅复制镜头主文件。外部 DLL、玻璃库和数据依赖需单独检查。看到 `partial` 时，请查看 `skipped`，确认哪些量实际取得。复测入口不保存优化处方。基础几何追迹不支持折返反射、中心遮挡、偏振或衍射。几何净空不能给出暗场背景功率，抽样通过比例也不能直接当成实测量产良率。
+
+## 来源与使用范围
+
+工程思路及参考链接见[工程复核指南](references/engineering.md#参考思路)。本仓库不分发厂商程序、玻璃目录、专利处方或实机数据。算例用于复算和教学，不能据此判断特定产品的制造、专利实施或市场准入条件。第三方名称和商标归相应权利人所有。
+
+当前版本未附加开源许可证。公开可见并不代表授予任意改编、再分发或商用权利。使用时请遵循适用法律及 [GitHub 服务条款](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service)。
 
 ## 贡献
 
